@@ -1,5 +1,5 @@
 Welcome to the Amsterdam wiki!
 
-# Installation
+### Installation
 
 * [[Ubuntu|UbuntuInstall]]
