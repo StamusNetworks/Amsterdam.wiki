@@ -4,7 +4,7 @@ Install dependencies:
 
 ```
 sudo apt-get install docker.io python-pip libyaml-dev build-essential libssl-dev python-dev libssl-dev  libffi-dev
-sudo pip install docker-py
+sudo pip install "docker-py<1.10"
 sudo pip install pyOpenSSL
 ```
 Then you can install Amsterdam:
