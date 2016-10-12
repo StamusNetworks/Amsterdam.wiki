@@ -2,5 +2,5 @@ Welcome to the Amsterdam wiki!
 
 ### Installation
 
-* [[Debian|DebianInstall]]
-* [[Ubuntu|UbuntuInstall]]
+* [[Debian|Debian-Installation]]
+* [[Ubuntu|Ubuntu-Installation]]
